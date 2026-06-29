@@ -1,0 +1,12 @@
+# Smart Elevator System Configuration
+
+Floors=20
+Elevators=4
+Capacity=5
+
+SchedulingAlgorithm=1
+
+# 1 = Nearest Elevator
+# 2 = Least Loaded
+# 3 = Shortest Estimated Time
+# 4 = Priority Scheduler

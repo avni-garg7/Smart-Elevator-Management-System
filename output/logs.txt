@@ -1,0 +1,12 @@
+=========================================
+SMART ELEVATOR SYSTEM LOG
+=========================================
+
+Simulation Started
+[11:09:17] Passenger 1 Generated
+[11:18:31] Passenger 1 Generated
+[11:24:38] Passenger 1 Generated
+[12:21:08] Passenger 1 Generated
+[12:21:54] Passenger 2 Generated
+[12:21:54] Passenger 3 Generated
+[12:21:54] Passenger 4 Generated
